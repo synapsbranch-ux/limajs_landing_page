@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIMAJS MOTORS S.A. - Transport Intelligent</title>
+    <meta name="description" content="Découvrez LIMAJS MOTORS S.A. - Solutions de transport urbain en commun intelligentes, carte temps réel, e-ticketing QR/NFC et navettes à la demande.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f5f7ff',
+                            100: '#ebf0ff',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glow-bg {
+            background: radial-gradient(circle at 50% 50%, rgba(59, 130, 246, 0.15) 0%, transparent 60%);
+        }
+        .glass {
+            background: rgba(15, 23, 42, 0.65);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased overflow-x-hidden selection:bg-blue-600 selection:text-white">
+
+    <!-- Header -->
+    <header class="fixed top-0 inset-x-0 z-50 border-b border-white/5 bg-slate-950/80 backdrop-blur-md">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2">
+                <span class="h-8 w-8 rounded-lg bg-blue-600 flex items-center justify-center font-black text-white text-lg tracking-wider">L</span>
+                <span class="font-extrabold text-lg tracking-wide bg-gradient-to-r from-white to-slate-400 bg-clip-text text-transparent">LIMAJS MOTORS</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-400">
+                <a href="#features" class="hover:text-white transition-colors">Services</a>
+                <a href="#apps" class="hover:text-white transition-colors">Applications</a>
+                <a href="#technology" class="hover:text-white transition-colors">Technologie</a>
+                <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <a href="#apps" class="bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs px-4 py-2 rounded-full transition-all shadow-lg shadow-blue-600/20 active:scale-95">Télécharger l'app</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-36 pb-20 md:pt-48 md:pb-32 overflow-hidden">
+        <div class="absolute inset-0 glow-bg pointer-events-none"></div>
+        <div class="max-w-5xl mx-auto px-4 text-center relative z-10">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-blue-500/30 bg-blue-500/10 text-xs font-semibold text-blue-400 mb-6 animate-pulse">
+                <span class="h-2 w-2 rounded-full bg-blue-500"></span>
+                Réseau de Mobilité Connecté Juin 2026
+            </span>
+            <h1 class="text-4xl md:text-6xl font-black tracking-tight leading-none text-white max-w-4xl mx-auto">
+                Le transport urbain de demain, <br>
+                <span class="bg-gradient-to-r from-blue-400 via-indigo-400 to-purple-400 bg-clip-text text-transparent">intelligent et temps réel</span>
+            </h1>
+            <p class="mt-6 text-base md:text-lg text-slate-400 max-w-2xl mx-auto font-light leading-relaxed">
+                LIMAJS MOTORS S.A. redéfinit la mobilité urbaine collective. Profitez d'abonnements dématérialisés, d'un e-ticketing QR/NFC instantané et de navettes à la demande connectées en direct.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#apps" class="w-full sm:w-auto bg-white hover:bg-slate-200 text-slate-950 font-bold px-8 py-3.5 rounded-xl transition-all shadow-xl active:scale-95 text-center">
+                    Accéder aux applications
+                </a>
+                <a href="#features" class="w-full sm:w-auto border border-white/10 hover:border-white/30 bg-white/5 text-white font-bold px-8 py-3.5 rounded-xl transition-all active:scale-95 text-center">
+                    En savoir plus
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 border-t border-white/5 bg-slate-900/20">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-white">Une suite d'outils interconnectés</h2>
+                <p class="mt-4 text-slate-400 font-light">L'ensemble de notre écosystème collabore en temps réel pour offrir une fluidité sans couture, de la réservation à l'embarquement.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Feature 1 -->
+                <div class="glass p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="h-10 w-10 rounded-xl bg-blue-600/20 text-blue-500 flex items-center justify-center font-bold mb-6">01</div>
+                        <h3 class="text-lg font-bold text-white mb-2">Passenger App</h3>
+                        <p class="text-sm text-slate-400 font-light leading-relaxed">Planifiez vos voyages, rechargez votre portefeuille transport, réservez des bus à la demande et présentez votre titre QR/NFC.</p>
+                    </div>
+                </div>
+                <!-- Feature 2 -->
+                <div class="glass p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="h-10 w-10 rounded-xl bg-indigo-600/20 text-indigo-500 flex items-center justify-center font-bold mb-6">02</div>
+                        <h3 class="text-lg font-bold text-white mb-2">Driver App</h3>
+                        <p class="text-sm text-slate-400 font-light leading-relaxed">Un outil mobile professionnel pour les chauffeurs : feuille de route, guidage, scan rapide des passagers et signalement d'incidents.</p>
+                    </div>
+                </div>
+                <!-- Feature 3 -->
+                <div class="glass p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="h-10 w-10 rounded-xl bg-purple-600/20 text-purple-500 flex items-center justify-center font-bold mb-6">03</div>
+                        <h3 class="text-lg font-bold text-white mb-2">Admin Dashboard</h3>
+                        <p class="text-sm text-slate-400 font-light leading-relaxed">Supervision complète : suivi GPS en direct, statistiques d'achalandage, validation des recharges manuelles, comptabilité et RH.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apps Section -->
+    <section id="apps" class="py-20 border-t border-white/5">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-white">Nos applications mobiles</h2>
+                <p class="mt-4 text-slate-400 font-light">Téléchargez l'application adaptée à votre besoin et commencez votre voyage dès aujourd'hui.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- App Pax -->
+                <div class="glass p-8 rounded-3xl relative overflow-hidden flex flex-col justify-between h-96">
+                    <div>
+                        <span class="px-2.5 py-0.5 rounded-full border border-blue-500/30 bg-blue-500/10 text-[10px] font-bold uppercase tracking-wider text-blue-400">Client</span>
+                        <h3 class="text-2xl font-black text-white mt-4">Application Passager</h3>
+                        <p class="text-sm text-slate-400 mt-2 font-light max-w-sm">Accédez instantanément à votre wallet, rechargez par virement, achetez un abonnement mensuel et réservez des bus en direct.</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <a href="#" class="bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs px-6 py-3 rounded-xl transition-all">Télécharger</a>
+                        <span class="text-xs text-slate-500">iOS · Android · PWA</span>
+                    </div>
+                </div>
+
+                <!-- App Driver -->
+                <div class="glass p-8 rounded-3xl relative overflow-hidden flex flex-col justify-between h-96">
+                    <div>
+                        <span class="px-2.5 py-0.5 rounded-full border border-indigo-500/30 bg-indigo-500/10 text-[10px] font-bold uppercase tracking-wider text-indigo-400">Opérateur</span>
+                        <h3 class="text-2xl font-black text-white mt-4">Application Chauffeur</h3>
+                        <p class="text-sm text-slate-400 mt-2 font-light max-w-sm">Le terminal d'embarquement embarqué. Lecture NFC, décodeur QR Code en temps réel et messagerie directe avec l'exploitation.</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <a href="#" class="bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs px-6 py-3 rounded-xl transition-all">Accès Chauffeur</a>
+                        <span class="text-xs text-slate-500">Android App</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section id="technology" class="py-20 border-t border-white/5 bg-slate-900/20">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-extrabold text-white tracking-tight">Validation en direct & technologie NFC</h2>
+                    <p class="mt-4 text-slate-400 font-light leading-relaxed">
+                        Nos bus intègrent des lecteurs sécurisés capables d'interpréter les codes QR temporels (TOTP) générés par l'application passager ainsi que les cartes NFC physiques.
+                    </p>
+                    <ul class="mt-6 space-y-3 text-sm text-slate-300">
+                        <li class="flex items-center gap-2">
+                            <span class="h-1.5 w-1.5 rounded-full bg-blue-500"></span>
+                            Synchronisation par Server-Sent Events (SSE) en moins d'une seconde
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="h-1.5 w-1.5 rounded-full bg-blue-500"></span>
+                            Sécurisation cryptographique hors-ligne (tokens signés asymétriques)
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="h-1.5 w-1.5 rounded-full bg-blue-500"></span>
+                            Débits et transactions financières validés en temps réel
+                        </li>
+                    </ul>
+                </div>
+                <div class="glass p-6 rounded-3xl space-y-4">
+                    <div class="flex items-center justify-between border-b border-white/5 pb-3">
+                        <span class="text-xs font-bold uppercase text-slate-400">Validateur embarqué</span>
+                        <span class="h-2.5 w-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                    </div>
+                    <div class="py-8 flex flex-col items-center justify-center text-center">
+                        <span class="text-emerald-500 bg-emerald-500/10 h-16 w-16 rounded-full flex items-center justify-center font-bold text-3xl mb-4">✔</span>
+                        <p class="text-lg font-bold text-white">ACCÈS AUTORISÉ</p>
+                        <p class="text-xs text-slate-400 mt-1">Ticket validé · Solde déduit : -1.50 €</p>
+                    </div>
+                    <div class="bg-white/5 p-3 rounded-xl text-[11px] font-mono text-slate-400 flex justify-between">
+                        <span>Passenger: PAX-DEMO01</span>
+                        <span>Terminal: BUS-309</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 border-t border-white/5">
+        <div class="max-w-md mx-auto px-4 text-center">
+            <h2 class="text-3xl font-extrabold text-white">Contactez-nous</h2>
+            <p class="mt-2 text-sm text-slate-400 font-light">Une question ? Un problème avec un versement ou un justificatif ? Notre équipe vous répond.</p>
+            
+            <form class="mt-8 space-y-4 text-left">
+                <div>
+                    <label class="text-xs text-slate-400 font-bold uppercase" for="email">Adresse E-mail</label>
+                    <input type="email" id="email" class="w-full bg-slate-900 border border-white/10 rounded-xl px-4 py-3 text-sm text-slate-100 mt-1 focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600" placeholder="ex: jean.dupont@email.com">
+                </div>
+                <div>
+                    <label class="text-xs text-slate-400 font-bold uppercase" for="message">Message</label>
+                    <textarea id="message" rows="4" class="w-full bg-slate-900 border border-white/10 rounded-xl px-4 py-3 text-sm text-slate-100 mt-1 focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600" placeholder="Comment pouvons-nous vous aider ?"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-3.5 rounded-xl transition-all shadow-lg shadow-blue-600/10 active:scale-95">Envoyer le message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/5 bg-slate-950">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-6 text-sm text-slate-500">
+            <div class="flex items-center gap-2">
+                <span class="h-6 w-6 rounded bg-blue-600 flex items-center justify-center font-black text-white text-xs">L</span>
+                <span class="font-extrabold text-slate-400">LIMAJS MOTORS S.A.</span>
+            </div>
+            <p class="font-light text-center md:text-right">&copy; 2026 LIMAJS MOTORS S.A. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
